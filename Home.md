@@ -1,7 +1,9 @@
 # Detailed documentation
 Sample android application that can currently receive and transmit Bluetooth advertisements
 
-Adapted from https://www.youtube.com/watch?v=wLRQ9EClYuA
+References:
+- https://www.youtube.com/watch?v=wLRQ9EClYuA
+- https://punchthrough.com/android-ble-guide/
 
 ## Prerequisites
 An Android device with Bluetooth capabilities (according to the documentation for the Android emulator, it does not support Bluetooth emulation, hence why you'll need an Android phone).
